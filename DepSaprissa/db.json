@@ -1,0 +1,43 @@
+{
+  "productos": [
+    {
+      "id": "4346",
+      "nombre": "Camisa",
+      "precio": "2000",
+      "stock": "3"
+    }
+  ],
+  "usuarios": [
+    {
+      "nombreUsu": "admin",
+      "pass": "123456",
+      "role": "admin",
+      "id": "1"
+    },
+    {
+      "id": "fa6c",
+      "nombreUsu": "jb",
+      "pass": "123456",
+      "nombre": "John Briones",
+      "telefono": "12345678",
+      "role": "Cliente"
+    },
+    {
+      "id": "d126",
+      "nombreUsu": "jb",
+      "pass": "123456",
+      "nombre": "Barry Vega",
+      "telefono": "88888888",
+      "role": "admin"
+    }
+  ],
+  "entradas": [
+    {
+      "id": "a545",
+      "evento": "San Carlos",
+      "fecha": "2026-03-13",
+      "precio": "1001"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

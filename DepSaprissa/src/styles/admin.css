@@ -1,0 +1,131 @@
+ .admin-dashboard { 
+    padding: 20px; 
+    color: #fff; 
+    background: #080002;
+background: linear-gradient(90deg,rgba(8, 0, 2, 0) 0%, rgba(8, 0, 2, 1) 100%, rgba(8, 0, 2, 0.83) 50%);
+     
+}
+
+.admin-header { 
+    text-align: center; 
+    margin-bottom: 30px; 
+}
+
+.admin-tabs { 
+    display: flex; 
+    justify-content: center; 
+    gap: 10px; 
+    margin-top: 20px; 
+}
+
+.admin-tabs button { 
+    padding: 10px 20px; 
+    border: none; 
+    background: #5f1148; 
+    color: white; 
+    cursor: pointer; 
+    border-radius: 5px; 
+}
+
+.admin-tabs button.active { 
+    background: #c3bccd; 
+    color: #3b114d; 
+    font-weight: bold; 
+}
+
+.admin-content { 
+    display: grid; 
+    grid-template-columns: 1fr 2fr; 
+    gap: 30px; 
+}
+
+.admin-form-container { 
+    background-image: linear-gradient(to bottom, gray, white);
+    padding: 20px; 
+    border-radius: 10px; 
+    border: 1px solid #7d3ca1; 
+    height: fit-content;
+}
+
+.admin-form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+}
+
+.admin-form input, .admin-form select { 
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid #7d3ca1; 
+    background: black; 
+    color: white; 
+}
+
+.form-buttons { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.btn-save { 
+   background: #080002;
+background: linear-gradient(90deg,rgba(8, 0, 2, 0) 0%, rgba(8, 0, 2, 1) 100%, rgba(8, 0, 2, 0.83) 50%);
+    color: white; 
+    border: none; 
+    padding: 10px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    flex: 1; 
+}
+
+.btn-cancel { 
+    background: #6c757d; 
+    color: white; 
+    border: none; 
+    padding: 10px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+.admin-table-container { 
+    background-image: linear-gradient(to bottom, gray, white);
+    padding: 20px; 
+    border-radius: 10px; 
+    border: 1px solid #7d3ca1; 
+    color: black;
+}
+
+.admin-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+
+.admin-table th, .admin-table td { 
+    padding: 12px; 
+    text-align: left; 
+    border-bottom: 1px solid #7d3ca1; 
+}
+
+.btn-edit { 
+    background: #5f1148; 
+    color: white;
+    border: none; 
+    padding: 5px 10px; 
+    border-radius: 3px; 
+    cursor: pointer; 
+    margin-right: 5px; 
+}
+
+.btn-delete { 
+    background: #5f1148; 
+    color: white; 
+    border: none; 
+    padding: 5px 10px; 
+    border-radius: 3px; 
+    cursor: pointer; 
+}
+
+@media (max-width: 900px) { 
+    .admin-content { 
+        grid-template-columns: 1fr; 
+    } 
+}

@@ -1,0 +1,79 @@
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.menu img {
+  width: 45px;
+  /* Tamaño pequeño del logo */
+  height: 45px;
+  object-fit: contain;
+  /* Asegura que el logo no se deforme */
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.menulinks {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+
+}
+
+.menulinks a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menulinks a:hover {
+  color: #610b24;
+}
+
+.btn-logout-nav {
+  background: #610b24;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.btn-logout-nav:hover {
+  background: #7a0d2d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(97, 11, 36, 0.4);
+}
+
+.btn-logout-nav:active {
+  transform: translateY(0);
+}
+
+/*Formas de redireccionar a otra pag*/
+/*Link (Declarativo): Ideal para menús de navegación y enlaces directos.
+jsx
+import { Link } from 'react-router-dom';
+<Link to="/otra-pagina">Ir a otra página</Link>
+useNavigate (Programático): Útil para redirecciones tras acciones, como enviar un formulario.
+jsx
+import { useNavigate } from 'react-router-dom';
+const navigate = useNavigate();
+const manejarClick = () => { navigate('/otra-pagina'); };
+Navigate (Redirección): Componente para redirigir automáticamente cuando se renderiza.
+jsx
+import { Navigate } from 'react-router-dom';
+if (!usuario) return <Navigate to="/login" />;*/

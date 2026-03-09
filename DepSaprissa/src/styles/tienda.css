@@ -1,0 +1,81 @@
+.tienda-contenedor {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+.tienda-banner {
+background-image: url('https://images.unsplash.com'); 
+  background-size: cover;
+  background-position: center;
+  height: 100px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+.tienda-titulo {
+  color: #610b24; /* Morado Saprissa */
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.tienda-subtitulo {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.productos-lista {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta-producto {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  background-color: #f9f9f9;
+}
+
+.imagen-espacio {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  background: #eee;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.tarjeta-producto h3 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.categoria {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.precio {
+  color: #610b24;
+  font-weight: bold;
+  font-size: 1.3rem;
+  margin: 15px 0;
+}
+
+.boton-comprar {
+  background-color: #610b24;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+.boton-comprar:hover {
+  background-color: #4a081b;
+}

@@ -1,0 +1,155 @@
+.calendario-seccion {
+  background-color: #fff;
+  padding: 50px 5%;
+}
+
+.calendario-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.linea-morada {
+  width: 60px;
+  height: 4px;
+  background-color: #610b24;
+  margin: 10px auto;
+}
+
+.contenedor-partidos {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.fila-partido {
+  display: grid;
+  grid-template-columns: 100px 1fr 250px; /* Tres columnas claras */
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 25px 0;
+  transition: background 0.3s;
+}
+
+.fila-partido:hover {
+  background-color: #fafafa;
+}
+
+.col-fecha {
+  text-align: center;
+  border-right: 2px solid #610b24;
+}
+
+.n-dia { font-size: 2rem; font-weight: 900; display: block; line-height: 1; }
+.n-mes { font-size: 0.8rem; color: #666; font-weight: bold; }
+
+.col-encuentro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.equipo-local, .equipo-visita {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.equipo-local { justify-content: flex-end; }
+
+.escudo-img {
+  width: 60px;  /* Espacio ideal para el escudo */
+  height: 60px;
+  object-fit: contain;
+}
+
+.nombre-club {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.versus {
+  font-weight: 900;
+  color: #610b24;
+  background: #eee;
+  padding: 8px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+
+.col-detalles {
+  text-align: right;
+  padding-left: 20px;
+}
+
+.torneo-txt { font-weight: bold; margin: 0; color: #610b24; }
+.hora-txt { font-size: 0.85rem; color: #777; margin: 5px 0; }
+
+.btn-tickets {
+  background-color: #610b24;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.btn-tickets.inactivo {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .fila-partido {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+  .col-fecha { border-right: none; border-bottom: 2px solid #610b24; padding-bottom: 10px; }
+  .equipo-local { justify-content: center; flex-direction: column-reverse; }
+  .equipo-visita { flex-direction: column; justify-content: center; }
+  .col-detalles { text-align: center; padding: 0; }
+}
+.col-encuentro img {
+    width: 45px;          /* Tamaño pequeño del logo */
+    height: 45px;
+    object-fit: contain;  /* Asegura que el logo no se deforme */
+    background: #f0f0f0;
+    padding: 5px;
+    border-radius: 50%;   /* Hace que el fondo sea circular */
+    border: 1px solid #ddd;
+}
+/* Estilo para el link de Calendario (suponiendo que usas <a> o <Link> de React) */
+.btn-calendario, 
+a.btn-calendario {
+    display: inline-block;
+    text-decoration: none;      /* Quita el subrayado azul */
+    color: #ffffff;                /* Color del texto (puedes usar negro o gris oscuro) */
+    background-color: #4d0647;     /* Fondo blanco */
+    border: 2px solid #333;     /* Borde sólido */
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;  /* Animación suave */
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Efecto al pasar el mouse (Hover) */
+.btn-calendario:hover {
+    background-color: #ffffff;     /* Fondo se vuelve oscuro */
+    color: #530853;                /* Texto se vuelve blanco */
+    text-decoration: none;      /* Asegura que no aparezca el subrayado */
+}
+
+/* Si quieres que se vea como un link de texto pero sin el azul feo */
+.link-limpio {
+    text-decoration: none;
+    color: inherit;             /* Hereda el color del texto del padre */
+}

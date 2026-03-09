@@ -1,0 +1,207 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url('https://cdn.prod.website-files.com/651b1b659c7acecc2a62695f/6851dc3ead286b024d364e35_3.png') center/cover;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.btn-morado {
+  background-color: #610b24;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+/* Stats */
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background-color: #f4f4f4;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-card h2 {
+  color: #610b24;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+/* Info Section */
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 60px 10%;
+  align-items: center;
+}
+
+.saprissa-list {
+  list-style: none;
+  padding: 0;
+}
+
+.saprissa-list li {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.image-placeholder {
+  background-color: #ccc;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .info-section {
+    grid-template-columns: 1fr;
+  }
+}
+.info-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  border: 2px solid #5d112b; /* El morado característico */
+}
+
+.info-image:hover {
+  transform: scale(1.02);
+}
+
+/* Estilo de la imagen */
+.info-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.9);
+  transition: filter 0.3s ease;
+}
+
+.info-image:hover img {
+  filter: brightness(1.1);
+}
+
+/* El texto sobre la imagen (Placeholder) */
+.image-placeholder {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(102, 64, 77, 0.9)); /* Degradado morado */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.section-title {
+  text-align: center;
+  color: #610b24;
+  font-size: 2rem;
+  margin: 40px 0;
+  text-transform: uppercase;
+}
+
+.jugadores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 0 10%;
+  margin-bottom: 30px;
+}
+
+.jugador-card {
+  background: white;
+  height: 91%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  border-bottom: 5px solid #610b24;
+  text-align: center;
+}
+
+.jugador-card:hover {
+  transform: translateY(-10px);
+}
+
+.jugador-img-placeholder {
+  padding: 20px;
+  background-color: #eee;
+  color: #bbb;
+  font-size: 2rem;
+  font-weight: bold;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.jugador-info {
+  padding: 20px;
+}
+
+.jugador-info-especial {
+  padding: 20px;
+  background: linear-gradient(135deg, #610b24 0%, #330514 100%);
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dorsal {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #610b24;
+}
+
+.jugador-info-especial .dorsal {
+  color: #ffcc00; /* Dorado para el capitán */
+}
+
+.jugador-card h3 {
+  margin: 5px 0;
+  font-size: 1.2rem;
+}
+
+.jugador-card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.jugador-info-especial p {
+  color: #ddd;
+}

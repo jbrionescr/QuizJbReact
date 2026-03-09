@@ -1,0 +1,43 @@
+.profile-container{
+padding: 40px; 
+background-image: linear-gradient(to bottom, gray, white);
+color: white; 
+min-height: 80vh;
+
+}
+.profile-card{
+    background: #080002;
+    background: linear-gradient(90deg,rgba(8, 0, 2, 0) 0%, rgba(8, 0, 2, 1) 100%, rgba(8, 0, 2, 0.83) 50%);; 
+    padding: 30px; 
+    border-radius: 15px; 
+    max-width: 600px; 
+    margin: 0 auto; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3)
+}
+h1{
+   border-bottom: 2px solid #610b24; 
+   padding-bottom: 10px; 
+   margin-bottom: 20px
+}
+label{
+    font-weight: bold; 
+    color: #610b24; 
+    display: block
+}
+span{
+    font-size: 1.2rem;
+}
+.profile-actions{
+    margin-top: 40px; 
+    display: flex; 
+    gap: 15px
+}
+.btn-auth{
+    text-decoration: none; 
+    text-align: center; 
+    flex: 1; 
+    padding: 12px; 
+    background: #610b24; 
+    color: white; 
+    border-radius: 5px
+}
